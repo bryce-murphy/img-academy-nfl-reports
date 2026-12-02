@@ -1,0 +1,17 @@
+schema = 1
+source = "claude"
+model = "claude-opus-5-5"
+featured_player_id = "00-0041393"
+headline = "Daylen Everette picks off Bo Nix as Steelers rout Broncos 27-5"
+dek = "IMG Academy alumni met in Jacksonville: Carnell Tate caught 8 passes for 141 yards for Tennessee, but Daniel Faalele's Jaguars won 37-20."
+lead = "Daylen Everette lived in Denver's passing lanes. The Steelers cornerback defended 3 passes, and the last one mattered most: he intercepted Bo Nix at the Pittsburgh 7 in the fourth quarter and ran it back 20 yards. That stop helped hold the Broncos to 5 points in a 27-5 home win. In Indianapolis, J.J. McCarthy threw for 268 yards and a touchdown as the Giants edged the Colts 34-30. 16 of the 23 alumni we follow played this week."
+alternates = ["Carnell Tate catches 8 for 141 yards as Titans fall at Jacksonville", "J.J. McCarthy throws for 268 yards as Giants edge Colts 34-30"]
+
+# Roster move: Andre Cisco, Jets → Lions (first week with the new team).
+# To say why, uncomment the lines below and fill them in with a link from an allowed site (docs/OPERATIONS.md).
+# [[roster_moves]]
+# player_id = "00-0036941"
+# kind = ""                 # trade | waiver claim | signing
+# date = YYYY-MM-DD
+# details = ""              # optional, your words from the source
+# source = "https://"

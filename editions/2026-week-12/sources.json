@@ -1,0 +1,93 @@
+{
+  "current_rosters": {
+    "fetched_at": "2026-12-02T15:42:51.076698+00:00",
+    "rows": 3089,
+    "sha256": "c1e4043793214db6afdbdf435779b94698dd14bb1480358e766b9de9bebf326c",
+    "updated_at": "2026-12-02T07:04:16Z",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv"
+  },
+  "ftn": {
+    "fetched_at": "2026-12-02T15:43:00.934795+00:00",
+    "rows": 30324,
+    "sha256": "00568131a65a920930b876b4bca2f7b8e801169ac55dd6238138c58971d2ee62",
+    "updated_at": "2026-12-02T06:00:52Z",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/ftn_charting/ftn_charting_2026.csv"
+  },
+  "injuries": {
+    "fetched_at": "2026-12-02T15:42:57.141250+00:00",
+    "rows": 3857,
+    "sha256": "da18290341d5df8277795f611ab2a3bcd8ba3d8312b9c6ae378051e83b00cba1",
+    "updated_at": "2026-12-02T07:01:02Z",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv"
+  },
+  "ngs_passing": {
+    "fetched_at": "2026-12-02T15:42:58.695427+00:00",
+    "rows": 6332,
+    "sha256": "d07708168ee02585d6c6c4fd1281b198c090e6c3ab9a643084eaad35a30472e0",
+    "updated_at": "2026-12-02T07:01:39Z",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_passing.csv.gz"
+  },
+  "ngs_receiving": {
+    "fetched_at": "2026-12-02T15:42:59.413555+00:00",
+    "rows": 15674,
+    "sha256": "03cbae2149768befaebad226caaa56972e86e13f0d4360d70996acd61710a55b",
+    "updated_at": "2026-12-02T07:01:52Z",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_receiving.csv.gz"
+  },
+  "ngs_rushing": {
+    "fetched_at": "2026-12-02T15:43:00.193113+00:00",
+    "rows": 6466,
+    "sha256": "ea12f7d67be51c2d3c9bb3bc70b83e48fba02886919a114bd4b80eaeef9fcd96",
+    "updated_at": "2026-12-02T07:01:46Z",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/nextgen_stats/ngs_rushing.csv.gz"
+  },
+  "pbp": {
+    "fetched_at": "2026-12-02T15:42:54.372129+00:00",
+    "rows": 2769,
+    "sha256": "25c39b2855bc4f8e7af500bbca424bbb5284941f94456c9ec81c56e0d478ffeb",
+    "updated_at": "2026-12-02T10:02:15Z",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz"
+  },
+  "players": {
+    "fetched_at": "2026-12-02T15:42:51.798615+00:00",
+    "rows": 26512,
+    "sha256": "9f8c28d9bc004ee9ed5da016828e7261bfc021b1b3165919fad0c220e94cebb1",
+    "updated_at": "2026-12-02T05:46:20Z",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv"
+  },
+  "rosters": {
+    "fetched_at": "2026-12-02T15:42:49.548011+00:00",
+    "rows": 31543,
+    "sha256": "4e8a122b74220e3effeae0972bcfc9871de7c74cf32369e74f455c24cb31714c",
+    "updated_at": "2026-12-02T07:04:13Z",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/weekly_rosters/roster_weekly_2026.csv"
+  },
+  "schedule": {
+    "fetched_at": "2026-12-02T15:42:48.754005+00:00",
+    "rows": 7548,
+    "sha256": "39607198a6e4e6645923175de1cfa4ba2a1fdb258540311ad4a34be4db3555d1",
+    "updated_at": "2026-12-02T15:35:52Z",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv.gz"
+  },
+  "snaps": {
+    "fetched_at": "2026-12-02T15:42:56.202845+00:00",
+    "rows": 16709,
+    "sha256": "0556d3c0200c6cce92d22c39157a7bc45cc8185c72784a48cbd854b33f256d6f",
+    "updated_at": "2026-12-01T12:01:31Z",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv"
+  },
+  "stats": {
+    "fetched_at": "2026-12-02T15:42:53.287042+00:00",
+    "rows": 12445,
+    "sha256": "416eab2a5d9fafd42e74684c958abcdd466f8866911047d797c4057961d78a90",
+    "updated_at": "2026-12-02T10:03:08Z",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
+  },
+  "teams": {
+    "fetched_at": "2026-12-02T15:42:57.690169+00:00",
+    "rows": 36,
+    "sha256": "4eab559fcf89cb4eaf61cb63a88abc47b01b6c9049187c59f3efe95888c3d048",
+    "updated_at": "2026-03-27T15:49:46Z",
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/teams/teams_colors_logos.csv"
+  }
+}
