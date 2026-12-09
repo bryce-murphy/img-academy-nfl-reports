@@ -1,0 +1,17 @@
+schema = 1
+source = "claude"
+model = "claude-opus-5-5"
+featured_player_id = "00-0041438"
+headline = "Carnell Tate goes for 187 yards as Titans beat Washington 27-20"
+dek = "IMG Academy linebackers hunted in pairs: Nolan Smith had two sacks and Jihaad Campbell one more in Philadelphia's 39-38 loss at Arizona."
+lead = "Carnell Tate didn't make Tennessee wait. With the clock barely started, Cam Ward hit him on a short throw to the right, and he turned it into an 83-yard touchdown. Washington never quite caught up to him, giving up catches of 30 and 44 yards as Tate finished with 187 yards on six grabs in a 27-20 win. JC Latham logged 71 offensive snaps up front in the same victory. Sixteen IMG Academy alumni played this week."
+alternates = ["Carnell Tate's 83-yard score sparks Titans' 27-20 win over Washington", "Nolan Smith sacks Arizona twice, but Eagles fall 39-38"]
+
+# Roster move: Andre Cisco, Jets → Lions (first week with the new team).
+# To say why, uncomment the lines below and fill them in with a link from an allowed site (docs/OPERATIONS.md).
+# [[roster_moves]]
+# player_id = "00-0036941"
+# kind = ""                 # trade | waiver claim | signing
+# date = YYYY-MM-DD
+# details = ""              # optional, your words from the source
+# source = "https://"
