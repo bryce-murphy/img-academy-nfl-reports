@@ -1,0 +1,26 @@
+schema = 1
+source = "claude"
+model = "claude-opus-5-5"
+featured_player_id = "00-0041438"
+headline = "Carnell Tate goes for 112 yards and a TD as Titans fall at Detroit"
+dek = "IMG Academy safeties landed on winning sides: Grant Delpit broke up 2 passes for Cleveland, and Andre Cisco made 2 solo tackles for Detroit."
+lead = "Carnell Tate was the reason Tennessee stayed in it at Detroit. He caught 6 of his 11 targets for 112 yards, scored from 3 yards out in the second quarter, and kept pushing late: a 20-yard catch early in the fourth, then a 58-yard deep ball with 2:34 left that a horse-collar penalty pushed even closer. The Titans still lost 31-24, with fellow IMG Academy alum Andre Cisco on the winning side. 15 IMG Academy alumni played this week."
+alternates = ["Carnell Tate's late 58-yard grab can't rescue Titans in Detroit", "Jihaad Campbell logs 10 assists in Eagles' 27-0 loss to Colts"]
+
+# Roster move: Andre Cisco, Jets → Lions (first week with the new team).
+# To say why, uncomment the lines below and fill them in with a link from an allowed site (docs/OPERATIONS.md).
+# [[roster_moves]]
+# player_id = "00-0036941"
+# kind = ""                 # trade | waiver claim | signing
+# date = YYYY-MM-DD
+# details = ""              # optional, your words from the source
+# source = "https://"
+
+# Roster move: DeMonte Capehart, left the Buccaneers (left after the game).
+# To say why, uncomment the lines below and fill them in with a link from an allowed site (docs/OPERATIONS.md).
+# [[roster_moves]]
+# player_id = "00-0041079"
+# kind = ""                 # release | waived
+# date = YYYY-MM-DD
+# details = ""              # optional, your words from the source
+# source = "https://"
