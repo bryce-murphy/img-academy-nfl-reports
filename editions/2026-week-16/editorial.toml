@@ -1,0 +1,26 @@
+schema = 1
+source = "claude"
+model = "claude-opus-5-5"
+featured_player_id = "00-0038549"
+headline = "DJ Turner II picks off Richardson as Bengals rout Colts 41-23"
+dek = "Two IMG Academy alumni met in Detroit: Andre Cisco split a late sack of J.J. McCarthy, who threw for 182 yards in the Giants' loss."
+lead = "Anthony Richardson kept testing DJ Turner II, and Turner kept answering. In the first quarter he tackled short completions to T. Warren, one of them a third-down stop. Early in the third, Richardson went deep to the same receiver; Turner undercut the throw, intercepted it at the Indianapolis 38 and returned it 15 yards. That turnover fit the shape of a 41-23 road rout for Cincinnati. Fifteen IMG Academy alumni played this week."
+alternates = ["Kaytron Allen scores from 8 yards out in Dolphins' 22-20 loss", "Andre Cisco splits a late sack as Lions hold off Giants 17-10"]
+
+# Roster move: Andre Cisco, Jets → Lions (first week with the new team).
+# To say why, uncomment the lines below and fill them in with a link from an allowed site (docs/OPERATIONS.md).
+# [[roster_moves]]
+# player_id = "00-0036941"
+# kind = ""                 # trade | waiver claim | signing
+# date = YYYY-MM-DD
+# details = ""              # optional, your words from the source
+# source = "https://"
+
+# Roster move: DeMonte Capehart, Buccaneers → Titans (first week with the new team).
+# To say why, uncomment the lines below and fill them in with a link from an allowed site (docs/OPERATIONS.md).
+# [[roster_moves]]
+# player_id = "00-0041079"
+# kind = ""                 # trade | waiver claim | signing
+# date = YYYY-MM-DD
+# details = ""              # optional, your words from the source
+# source = "https://"
